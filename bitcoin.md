@@ -1,0 +1,2 @@
+Welcome to the minar-bitcoin wiki!
+la mejor manera de  minar  bitoin es  en a pagina  de  eobot  donde    te  dan para iniciar  a minar  y deacuerdo a tu  esfuerzo   vas  ganado    dinero  y o cryptomonedas
